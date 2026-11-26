@@ -1,0 +1,10 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "movies",
+            "database": "${workspaceFolder:practica2}/data/moviebig.db"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+Práctica 2
+En esta práctica he realizado consultas sobre una base de datos de películas combinando filtros y condiciones.
+Ejercicio 1: He mostrado las películas estrenadas que han recaudado menos que su presupuesto. Para ello he comprobado el estado, la recaudación, el presupuesto y he obtenido el título, la recaudación y el presupuesto.
+Ejercicio 2: He buscado títulos que contuvieran la palabra «Terminator», sin tener en cuenta mayúsculas o minúsculas, y he mostrado el título y la fecha de estreno.
+Ejercicio 3: He consultado las películas cuya duración supera las dos horas y he obtenido su título, duración y valoración media.
+Ejercicio 4: He mostrado las películas cuyo estado no es «Released», junto con su título, estado y presupuesto.
+Ejercicio 5: He seleccionado películas con una valoración superior a 7 cuya descripción contiene la palabra «god». Para ello he mostrado el título, la valoración y la sinopsis.
+Ejercicio 6: He buscado películas con más de 1000 votos y una valoración igual o inferior a 5. He mostrado su título, número de votos, valoración y fecha de estreno.
+Ejercicio 7: He obtenido las películas con popularidad superior a 100 cuya descripción contiene la palabra «alien», mostrando título, popularidad, fecha y valoración.
+Ejercicio 8: He consultado las películas estrenadas antes del año 1980 y he mostrado su título, valoración y fecha de estreno.
+Ejercicio 9: He buscado películas cuyo eslogan tiene más de 100 caracteres y he mostrado el eslogan completo junto con su longitud y popularidad.
+Ejercicio 10: He seleccionado películas con una duración entre 1 minuto y 60 minutos y he obtenido su título, fecha de estreno, duración y valoración.

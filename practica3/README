@@ -1,0 +1,8 @@
+Práctica 3
+En esta práctica he realizado consultas más completas sobre películas de diferentes países de producción.
+Ejercicio 1: He mostrado las películas producidas en Estados Unidos ordenadas de mayor a menor popularidad. También he obtenido el identificador, título, popularidad, valoración y fecha de estreno.
+Ejercicio 2: He filtrado las películas estadounidenses con valoración igual o inferior a 5 y las he ordenado según su número de votos. He mostrado la información principal de cada película y su país de producción.
+Ejercicio 3: No he conseguido completar este ejercicio. Después de intentarlo varias veces no entendía por qué no obtenía el resultado correcto, así que decidí dejar un mensaje.
+Ejercicio 4: He consultado películas producidas en Japón, China, India o Corea del Sur y las he ordenado por país y por fecha de estreno. La consulta me ha permitido comparar varios mercados de producción.
+Ejercicio 5: He mostrado el país de producción, el idioma original y el título de cada película. Además, he utilizado una función para mostrar el título original como nombre alternativo cuando existe.
+Ejercicio 6: He buscado películas relacionadas con España tanto por el país de producción como por las compañías productoras. Tras probar varias variantes con texto en mayúsculas y minúsculas, he mostrado los títulos y los datos relacionados.

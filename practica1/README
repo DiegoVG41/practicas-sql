@@ -1,0 +1,7 @@
+Práctica 1
+En esta práctica he trabajado con la creación de tablas e inserción de datos en una base de datos de un zoológico.
+Ejercicio 1: He creado la tabla paraizoohuesped con datos como el nombre del animal, sexo, especie, jaula y peso. Después he mostrado su contenido con una consulta y la tabla ha quedado preparada para añadir registros.
+Ejercicio 2: He añadido el conejo Parches a la tabla, indicando su nombre, sexo, fechas, tipo de alimentación, jaula y peso. Al consultar la tabla he podido comprobar que el registro se había creado correctamente.
+Ejercicio 3: He insertado varios animales al mismo tiempo: el caballo Spirit y la pava Perla. He utilizado una sola sentencia de inserción con varios valores y he comprobado todos los datos de la tabla.
+Ejercicio 4: He registrado a la tigresa Fresa. En este ejercicio no he incluido su fecha de nacimiento y he comprobado que el campo correspondiente aparece vacío.
+Ejercicio 5: He añadido al cocodrilo Nilo con sus datos básicos, incluyendo especie, incorporación, jaula y peso, y he confirmado que el registro aparece al consultar la tabla.
